@@ -1,0 +1,71 @@
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css");
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #FDFCFB;
+    color: #2D2926;
+    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, "Helvetica Neue", "Segoe UI", "Apple SD Gothic Neo", sans-serif;
+  }
+}
+
+.font-serif {
+  font-family: 'Playfair Display', Georgia, Cambria, "Times New Roman", Times, serif;
+}
+
+.font-notosans {
+  font-family: 'Noto Sans KR', sans-serif;
+}
+
+.font-sans {
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.editorial-border {
+  border-color: rgba(45, 41, 38, 0.12);
+}
+
+.editorial-bg {
+  background-color: #FDFCFB;
+}
+
+.editorial-card-bg {
+  background-color: #FFFFFF;
+}
+
+.editorial-pane-bg {
+  background-color: #F5F2EE;
+}
+
+.editorial-charcoal {
+  color: #2D2926;
+}
+
+.editorial-accent {
+  color: #B19470;
+}
+
+.editorial-badge {
+  border: 1px solid rgba(45, 41, 38, 0.15);
+  background-color: #FFFFFF;
+  text-transform: uppercase;
+  font-size: 10px;
+  letter-spacing: 0.05em;
+}
+
+/* Custom minimal scrollbar for Editorial Aesthetic */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(45, 41, 38, 0.15);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(45, 41, 38, 0.35);
+}
+

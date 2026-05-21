@@ -1,0 +1,6 @@
+{
+  "name": "내 손안의 옷장",
+  "description": "내 옷들을 한눈에 등록하고 분류해 계절과 스타일별로 관리하며, AI 코디 추천과 믹스앤매치 가상 코디 및 위시리스트 쇼핑 플래닝을 한 곳에서 즐길 수 있는 개인 맞춤형 모바일 옷장 서비스입니다.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
